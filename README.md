@@ -1,3 +1,3 @@
 # Niðavellir encrypted updates
 
-This repository hosts encrypted updates for authorized Niðavellir installations. To enroll, enter the update key your administrator shared under **Settings → Software updates**.
+This repository hosts signed, encrypted Niðavellir updates. Install Niðavellir from the installer provided by your administrator, then use **Settings → Software updates** inside the app.
